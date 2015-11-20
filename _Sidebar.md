@@ -1,1 +1,3 @@
-[Paracraft on youtube](https://www.youtube.com/user/ParaEngine/videos)
+##### Links
+   - [Paracraft on youtube](https://www.youtube.com/user/ParaEngine/videos)
+   - [[Credits]]
