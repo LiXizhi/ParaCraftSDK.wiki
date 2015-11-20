@@ -20,7 +20,7 @@ Plugins of paracraft are owned by their respective developers.
 Kids Movie Creator is a very old shareware released in 2006, allowing kids to create 3d world and make movies. It was developed by the developer of Paracraft, but has nothing to do with Paracraft. However, if you purchased kids movie creator, your license key can be used as donation key in Paracraft as a give back from us. And we really thank you for your support and encourage you to move to the more advanced Paracraft software to make your movies.
 
 ## Magic Haqi
-[Magic Haqi](http://haqi.61.com) is a free/paid 3D MMORPG published by [taomee](http://www.taomee.com) in November, 2009, allowing kids to play, create and share 3d worlds. It has over 5 million registered users and tens of thousands of user created works in China. The software is developed and owned by the developers of Paracraft, but has nothing to do with Paracraft. The initial version of paracraft was developed as a module in Magic Haqi. We have valid contact with its publisher taomee for their use of paracraft or its source code. 
+[Magic Haqi](http://haqi.61.com) is a free/paid 3D MMORPG published by [taomee](http://www.taomee.com) in November, 2009, allowing kids to play, create and share 3d worlds. It has over 5 million registered users and tens of thousands of user created works in China. The software is developed and owned by the developers of Paracraft, but has nothing to do with Paracraft. The initial version of paracraft was developed as a module in Magic Haqi. We have valid contract with its publisher taomee for their use of paracraft and its source code. 
 
 ## Terms of Use & Privacy Policy
 Paracraft is a trade mark of Tatfook Inc, which is our biggest sponsor. 
