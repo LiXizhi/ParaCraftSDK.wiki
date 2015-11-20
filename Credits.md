@@ -11,7 +11,7 @@
 
 Paracraft uses color/bone blocks to create animated characters; and movie blocks and wires to create movie clips in the 3d world. And we must give credits to following orignal ideas from minecraft or its users: redstone wires, repeaters, command blocks, and various block types to approximate the natural world. 
 
-The developers of Paracraft have tried really hard to make the blocky world look different from minecraft. However, it is physically and phisophically difficult, because the most intuitive way to approximate nature and characters with blocks is to use even sized blocks. The community of minecraft have done a great job on this philosophy, which we believe should be shared and improved in later software like paracraft.
+The developers of Paracraft have tried really hard to make the blocky world look different from minecraft. However, it is physically and philosophically difficult, because the most intuitive way to approximate nature and characters with blocks is to use even sized blocks. The community of minecraft have done a great job on this philosophy, which we believe should be shared and improved in later software like paracraft.
 
 ## Plugins of Paracraft
 Plugins of paracraft are owned by their respective developers. 
