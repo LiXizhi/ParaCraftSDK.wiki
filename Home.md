@@ -7,11 +7,11 @@ ParacraftSDK is the software development environment for [Paracraft](http://www.
    * run bin/start.bat
 
 #### Directories
-   * ./samples 			Samples/templates, there may be a separate start.bat under each folder
-   * ./redist 			redistributable runtime environment of Paracraft.
-   * ./src			paracraft/NPL source code reference
-   * ./_apps			user created applications and a few app samples.
-   * ./_mod			user created plugins and a few plugin samples.
+   * ./samples: 		Samples/templates, there may be a separate start.bat under each folder
+   * ./redist: 			redistributable runtime environment of Paracraft.
+   * ./src:			paracraft/NPL source code reference
+   * ./_apps:			user created applications and a few app samples.
+   * ./_mod:			user created plugins and a few plugin samples.
 
 #### bin files
 ./bin/Start.bat		start paracraft in redist folder
