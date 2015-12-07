@@ -1,5 +1,5 @@
 # Paracraft Features
-In short, Paracraft is a free and open source animation software. We stick to the philosophy that everything is made up of blocks. It is made simple enough for everyone (including kids) to create animated stories. It is also powerful enough to create full-fledged cross-platform application with [NPL].
+In short, Paracraft is a free and open source animation software. We stick to the philosophy that everything is made up of blocks. Paracraft is made simple enough for everyone (including kids) to create animated stories. It is also powerful enough to create full-fledged cross-platform application with [NPL].
 
 Paracraft is written in C++ and NPL scripts. The low level graphics api and os functions are written in C++, which is a standalone computer game engine called ParaEngine.  Everything else is written in NPL scripting language. 
 
@@ -34,35 +34,35 @@ Paracraft is written in C++ and NPL scripts. The low level graphics api and os f
 * program your characters with items, commands or NPL script.
 * make detailed animations to each joint (see later sections) with 3d manipulators and inverse kinetics handles. 
 * facial expression editing with bones
-* import and use fbx file (supported embedded textures) as actor asset.
+* import and use fbx file (support embedded textures) as actor asset.
 * dozens of buildin actors and effect assets. 
 
 ### Movie Making
 * powerful movie blocks: adding cameras, actors, subtitles, musics, sounds, commands and many more. 
 * use wires to connect movie blocks to play movie clips in sequence or parallel.
 * role-playing actors to record physical animations like walking, and jumping. 
-* tweeking detailed animations with bone editors
-* [free plugin] export movie in a wide range of format, such as mp4, avi, gif, mov, etc. 
+* tweeking detailed animations with bone editors on top of recorded animations.
+* [free plugin] export movie in a wide range of video format, such as mp4, avi, gif, mov, etc. 
 
 ### Miscellaneous
 * 70+ high quality user created movie worlds to play and study (requires Internet connection to download).
 * 10+ video tutorials on website (Chinease/English)
 * private server: each client is a private server. multiple users can edit the same world at the same time.
-* NPL codei wiki: buildin personal webserver for learning NPL
+* NPL code wiki: buildin personal webserver for learning NPL
 * ParacraftSDK: for creating your own plugins for Paracraft. 
 * software can install and run offline without network connection. 
-* change language dynamically: currently Chinese and English. 
+* change UI language dynamically: currently supports English/Chinese. 
 * super small world size: a very large world typically take only a few hundred KB. 
 * play movie as stereo 3D (left/right eye) at real time. good for cheap VR solutions with mobile phones.
 
 ## ParaEngine/C++ features
-All logics above this section is written in NPL scripting language. This section lists features provided by the low level C++ game engine. In short, ParaEngine is a C++ general-purpose cross-platform game engine which is written since 2004 and used by several big projects. 
+_All logics above this section is written in NPL scripting language._ This section lists features provided by the low level C++ game engine. In short, ParaEngine is a C++ general-purpose cross-platform game engine which is written since 2004 and used by several big projects. 
+
 ### Overview
-* support PC/Web(via activeX plugin)/Android/iOS
+* support PC/Web(via activeX plugin)/Android/iOS, and linux (server only)
 * full-graphics support: directX/opengl renderer 
 * scriptable via NPL (our single language solution for both client and server side development)
 * extensible via C++/Mono C#/NPL. (NPL is always the recommended way)
-* physicsBT plugin for 3d physics
 * high performance multi-threading and network programming support
 
 ### Graphics
@@ -95,7 +95,7 @@ All logics above this section is written in NPL scripting language. This section
 ### Scripting engine
  * The build-in scripting engine is powered by NPL language. It mimics the functioning of neural networks and codes the logics of distributed game world into files that could be deployed to arbitrary runtime locations on the network.
  * In the NPL programming environment, it makes little difference between developing network applications and stand-alone ones.
- * All API of the game engine are exposed through the scripting interface, including GUI, game events, 3D scene management, AI game logics, resource management, networking, database queries, etc. It is possible to develop a traditional RPG game through the scripting interface only. The scripting interface is well documented with over 100, 000 lines of source code examples.
+ * All API of the game engine are exposed through the scripting interface, including GUI, game events, 3D scene management, AI game logics, resource management, networking, database queries, etc. It is possible to develop a traditional RPG game through the scripting interface only. The scripting interface is well documented with over 700, 000 lines of source code examples.
  * A rich set of libraries are developed using the scripting language, covering rich HTML renderer, networking, AI, Game Logics, and more.
  * Coding both client and server side logics with the same scripting language and libraries. 
 
@@ -116,7 +116,7 @@ All logics above this section is written in NPL scripting language. This section
 
 ### Tools and libraries:
 
- * 3dsmax7&8*9 model exporters: both static and animated models are supported. Characters with multiple animation sequences are also supported.
+ * 3dsmax7/8/9 model exporters: both static and animated models are supported. Characters with multiple animation sequences are also supported.
  * 3dsmax terrain, scene exporters: this is written in 3dsmax script, and we allow users to modify the source code to suit their needs in their own specific level design tools.
  * Virtual world builder: This is a simple to use in-game game development environment. It comes with a free collection of game art data. There are no sophisticated interfaces in it; even children can learn to play with it. One can create a huge 40,000m*40,000m game world by just mouse clicking and editing simple game events (the latter is only for serious users). Editable entities in the world builder includes: terrain, ocean, models, characters, GUI, sounds, lights, scripts, etc. It also supports a powerful feature called world inheritance, in which a new world can be built by inheriting from multiple existing game worlds. Virtual world builder is written entirely by our proprietary NPL scripting language and we allow users to modify the source code to suit their needs in their own specific level design tools. Chinese version only. English version is planned at the end of 2008.
  * In-game movie recorder: with source code in NPL
