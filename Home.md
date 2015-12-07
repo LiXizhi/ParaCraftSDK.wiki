@@ -1,7 +1,7 @@
 ##Welcome to the ParaCraftSDK wiki
 
 #### ParaCraftSDK Introduction
-ParacraftSDK is the software development environment for [Paracraft](http://www.paracraft.cn). Although Paracraft is mainly for education, NPL/ParacraftSDK allows for seriously software development. With ParacraftSDK, one can create plugins for paracraft, or standalone applications that can be published to PC/Web/Android/iOS for free. 
+ParacraftSDK is the software development environment for [Paracraft](http://www.paracraft.cn). Although Paracraft is mainly for education, NPL/ParacraftSDK allows for serious software development(see also [feature list](ParacraftFeatures)). With ParacraftSDK, one can create plugins for paracraft, or standalone applications that can be published to PC/Web/Android/iOS for free. 
 
 #### Quick Installation Guide
    * run bin/start.bat
@@ -14,6 +14,6 @@ ParacraftSDK is the software development environment for [Paracraft](http://www.
    * ./_mod:			user created plugins and a few plugin samples.
 
 #### bin files
-./bin/Start.bat		start paracraft in redist folder
-./bin/CreateParacraftApp.bat      create a new application project
-./bin/CreateParacraftMod.bat      create a new paracraft plugin project
+   * ./bin/Start.bat		start paracraft in redist folder
+   * ./bin/CreateParacraftApp.bat      create a new application project
+   * ./bin/CreateParacraftMod.bat      create a new paracraft plugin project
