@@ -128,5 +128,5 @@ _All logics above this section is written in NPL scripting language._ This secti
 ### Documentation and support: 
  * [NPL scripting reference](http://www.paraengine.com/twiki/bin/view/Main/NplReference)
  * [ParaEngine Wiki](http://www.paraengine.com/twiki/bin/view/Main/DevGettingStarted)
- * Book "Design and Implementation of a Distributed Game Engine": (approx. 350 pages, published in 2006) written by the main author of ParaEngine. Available in print. English version only.
+ * Book "Design and Implementation of a Distributed Game Engine": (approx. 350 pages, published in 2006) written by the main author of ParaEngine. Available in print and [online here](http://lixizhi.github.io/downloads/DisGameEngineVol1_review.pdf). English version only.
  * Website:[ParaEngine](http://www.paraengine.com/)
