@@ -46,7 +46,7 @@ Paracraft is written in C++ and NPL scripts. The low level graphics api and os f
 
 ### Miscellaneous
 * 70+ high quality user created movie worlds to play and study (requires Internet connection to download).
-* 10+ video tutorials on website (Chinease/English)
+* 10+ video tutorials on website (in English/Chinese)
 * private server: each client is a private server. multiple users can edit the same world at the same time.
 * NPL code wiki: buildin personal webserver for learning NPL
 * ParacraftSDK: for creating your own plugins for Paracraft. 
