@@ -102,4 +102,5 @@ Once you have deployed your plugin, you can start paracraft normally, such as ru
 You can redistribute your plugins in any way you like. We highly recommend that you code and release on github and inform us (via email or pull request) if you have just released some cool plugin. We are very likely to fork your code and review it. 
 
 ### Further Readings
-* Checkout all sample plugins in `./_mod` folder. 
+* Check out all sample plugins in `./_mod` folder. 
+* Check out all the SDK video tutorials by the author of Paracraft on the website.
