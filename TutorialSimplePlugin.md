@@ -29,12 +29,12 @@ When programming with NPL, the code will reference other script or asset file by
 * check if file exists in the search paths (by default it is the current working directory)
 * check if file exists in any loaded archive files (mainXXX.PKG or world/plugins ZIP files) in their loading order.
 * if the file is NPL script file, look for precompiled binary file at ./bin/_filename_.o also in above places and order.
-* if the file is listed in assetmanifest.txt, we will download it or open it from ./temp/cache if already downloaded.
+* if the file is listed in `asset_manifest.txt`, we will download it or open it from `./temp/cache` if already downloaded.
 * if none of above places are found, we will report file not found. 
 Please also note, some API allows you to use specify search order, temporarily disable some places, or include certain directory like the current writable directory. Please refer to the usage of each API for details. 
 
 ### Understanding Plugin Code
-When paracraft starts, it will load the file at `./Mod/_plugin_name_/main.lua` for each enabled plugin. So this is the entry point of any plugin, everything else is up to the developer. 
+When paracraft starts, it will load the file at `./Mod/_plugin_name_/main.lua` for each enabled plugin. It is the entry point of any plugin, everything else is up to the developer. 
 
 In our example, open the entry file `./_mod/HelloWorld/Mod/HelloWorld/main.lua` (see below). Because development directory is set to `_mod/HelloWorld` by startup command line, the relative path of above file is `./Mod/HelloWorld/main.lua`. This is why Paracraft can find the entry file. 
 
@@ -73,23 +73,24 @@ function HelloWorld:OnDestroy()
 end
 ```
 
-Most plugin will register a class in the "Mod" table, like above. The class usually inherits from `Mod.ModBase`. The class will be instantiated when paracraft starts, and its functions are called at appropriate time. 
+Most plugin will register a class in the "Mod" table, like above. The class usually inherits from `Mod.ModBase`. The class will be instantiated when paracraft starts, and its virtual functions are called at appropriate time. 
 
 For example, if your plugin contains custom commands or block items, you can register them in the `init()` method.
 
 ### How to write plugin
 There are three recommended ways to extend paracraft
 * create your own command: command is a powerful way to interact with the user. The rule of thumb is that **before you have any GUI dialog, consider writing a command first**. Command is easy to test, integrate, and capable of interacting with other commands. Graphic User Interface(GUI) is good, however, it can only interact with humans in strict ways, commands can interact with both human and other commands or programs. 
-* create custom items: custom items include entities, items, or blocks. This ensures that your code is modular and independent. The best way to add new functions to paracraft is by adding new block or item types. Consider the color block and movie block in paracraft, both contains GUI and complex logics. 
-* add filters: filters is useful way to inject your code at predefined integration points in Paracraft. 
-The least recommended way to extend the paracraft, is to clone the source code files of paracraft to development directory and modify them. Because plugin directory is searched before the main paracraft source code pkg file, it is possible to overwrite source code of paracraft in this way, but you are highly decouraged to do so. If you are requesting a feature that can not be added via the recommended way, please inform the developers of paracraft to add a new filter for you, instead of modifying its source code in your plugin. 
+* create custom items: custom items include entities, items, or blocks. This ensures that your code is modular and independent. The best way to add new functions to paracraft is by adding new block or item types. Consider the color block and movie block in paracraft, which contains both GUI and complex logics. 
+* add filters: filters is a useful way to inject your code at predefined integration points in Paracraft. 
+
+The least recommended way to extend paracraft is to clone the source code files of paracraft to development directory and modify them. Because plugin directory is searched before the main paracraft source code pkg file, it is possible to overwrite source code of paracraft in this way, but you are highly decouraged to do so. If you are requesting a feature that can not be added via the recommended ways, please inform the developers of paracraft to add a new filter for you, instead of modifying our source code directly in your plugin. 
 
 ### Documentation
 The best documentation is the source code of paracraft which is in the `./src/script/apps/Aries/Creator/Game` folder and several plugin demos in the `./_mod` folder. Since code is fully documented, use search by text for all the files in `./src/script`, as if you are googling on the web.
 
 ### Debugging
-* press F12 to bring up the buildin debugger.
-* use Ctrl+F3 to use the MCML browser for building GUI pages.
+* press `F12` to bring up the buildin debugger.
+* use `Ctrl+F3` to use the MCML browser for building GUI pages.
 * use `./redist/log.txt` to print and check log file.
 * use GUI debuggers for NPL in visual studio. 
 
