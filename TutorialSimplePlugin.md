@@ -25,7 +25,7 @@ It is useful to examine `./redist/log.txt` file to see if everything goes well. 
 
 ### Understanding File Path
 When programming with NPL, the code will reference other script or asset file by relative file name. The search order of a file is as follows:
-* check if file exists in the current development directory (in release time, this is the same as working directory)
+* check if file exists in the current development directory (in release time, this is the same as the working directory)
 * check if file exists in the search paths (by default it is the current working directory)
 * check if file exists in any loaded archive files (mainXXX.PKG or world/plugins ZIP files) in their loading order.
 * if the file is NPL script file, look for precompiled binary file at ./bin/_filename_.o also in above places and order.
@@ -36,7 +36,7 @@ Please also note, some API allows you to use specify search order, temporarily d
 ### Understanding Plugin Code
 When paracraft starts, it will load the file at `./Mod/_plugin_name_/main.lua` for each enabled plugin. So this is the entry point of any plugin, everything else is up to the developer. 
 
-In our example, open the entry file `./_mod/HelloWorld/Mod/HelloWorld/main.lua`. Because development directory is set to `_mod/HelloWorld`, so the relative path of above file is `./Mod/HelloWorld/main.lua`. This is how Paracraft found the file. 
+In our example, open the entry file `./_mod/HelloWorld/Mod/HelloWorld/main.lua` (see below). Because development directory is set to `_mod/HelloWorld` by startup command line, the relative path of above file is `./Mod/HelloWorld/main.lua`. This is why Paracraft can find the entry file. 
 
 ```
 local HelloWorld = commonlib.inherit(commonlib.gettable("Mod.ModBase"),commonlib.gettable("Mod.HelloWorld"));
@@ -92,6 +92,13 @@ The best documentation is the source code of paracraft which is in the `./src/sc
 * use Ctrl+F3 to use the MCML browser for building GUI pages.
 * use `./redist/log.txt` to print and check log file.
 * use GUI debuggers for NPL in visual studio. 
+
+### Plugin Deployment
+To deploy and test your plugin in production environment, you need to package all the files in your plugin's development directory (i.e. `_mod/HelloWorld/*.*`) into a zip file called `HelloWorld.zip`, and place the zip file to './redist/Mod/HelloWorld.zip'. It is important that the file path in the zip file resembles the relative path to the development directory (i.e. `Mod/HelloWorld/main.lua` in the `HelloWorld.zip`).
+
+Once you have deployed your plugin, you can start paracraft normally, such as running `./redist/Paracraft.exe`, enable your plugin in Paracraft and test it. 
+
+You can redistribute your plugins in any way you like. We highly recommend that you code and release on github and inform us (via email or pull request) if you have just released some cool plugin. We are very likely to fork your code and review it. 
 
 ### Further Readings
 * Checkout all sample plugins in `./_mod` folder. 
