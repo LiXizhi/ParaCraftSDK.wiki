@@ -1,14 +1,16 @@
-# All Paracraft Plugins
+# Download Paracraft Plugins 
 
-## How to install plugins manually
-For most script based plugins, just download the source code from the its github site and put its zip file into ./Mod folder, and then enable the plugin when paracraft starts. 
+## How to Install Plugins Manually
+For most script based plugins, just download the source code from its github site and put its zip file to ./Mod folder, and then enable the plugin in paracraft. 
 
-## Recommended plugins
+## Download Recommended plugins
 * [STL exporter](https://github.com/LiXizhi/STLExporter): save model to stl file and prepare for 3D printing
 * [MC importer](https://github.com/LiXizhi/MCImporter): load minecraft world dynamically from its world directory
 
-## All plugins
+## All User Uploaded Plugins
 **Please add your own plugin here for review **
+* [STL exporter](https://github.com/zhangleio/STLExporter) written by Leio: save model to stl file and prepare for 3D printing
+* [MC importer](https://github.com/lipengg/MCImporter) written by LiPeng: load minecraft world dynamically from its world directory
 
-## Publish your own plugin
-Simply edit this public wiki page to add your plugin download link at the all plugins section and fire an issue to the developer to review it. 
+## Publish Your Own Plugin
+Simply edit this public wiki page to add your plugin download link above and fire an issue to the developer to review it. 
