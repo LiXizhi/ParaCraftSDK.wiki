@@ -1,1 +1,1 @@
-website: [www.paracraft.cn](http://www.paracraft.cn) | [www.nplproject.com](www.nplproject.com)
+website: [www.paracraft.cn](http://www.paracraft.cn) | [www.nplproject.com](www.nplproject.com) | copyright by [tatfook 2016](http://lixizhi.github.io/ParaCraft/tatfook/)
