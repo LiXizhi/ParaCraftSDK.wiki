@@ -5,4 +5,5 @@
    - [[TutorialSimplePlugin]]
    - [[ParacraftFeatures]]
    - [ParacraftWiki](https://github.com/LiXizhi/ParaCraft/wiki)
+   - [[InstallNPLRuntime]]
    - [[Credits]]
