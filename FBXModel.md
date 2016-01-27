@@ -32,7 +32,7 @@ boy.xml文件格式如下
 * anims@neck_yaw_axis: 默认的头部左右转动轴。如果没有此参数将禁止头部转动。 例如"x","y","z","-z"等。
 * anims@neck_pitch_axis: 默认的头部上下转动轴。如果没有此参数将禁止头部转动。 例如"x","y","z","-z"等。
 * anim@name: 表示动画名字，只是方便用户看到
-* anim@id: id 是内部动作ID， 请参考[内部动作ID列表](#animids)。0表示待机， 4是走， 5是跑
+* anim@id: id 是内部动作ID， 请参考[内部动作ID列表](#Animation-Ids)。0表示待机， 4是走， 5是跑
 * anim@starttick， endtick: 动作区间。单位是帧tick.
 * anim@speed: 人物行走速度。单位m/s. 默认速度一般是4m/s. 
 * anim@looptype: 循环类型. 0 循环， 1 不循环
@@ -66,7 +66,8 @@ boy.xml文件格式如下
  * att_mount or att_shield: 默认坐骑点
  * att_mount[0-f]: att_mount0, att_mountf0, etc. 座位，车辆的化可以有最多256个座位。
 
-### <a name="animids"></a>内部动作ID列表
+### Animation Ids
+**内部动作ID列表**
 下面动作ID，引擎内部的自动机会自动切换。 ID<1000的动作为内部动作， 大与1000为外部动作。
 ```
 0 	STAND 站立姿势
