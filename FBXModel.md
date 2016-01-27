@@ -9,6 +9,34 @@ FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。
 > * 如果你希望FBX中内置贴图文件，请选择`Embed Media`. 否则贴图必须放在同目录下
 > * 文件扩展名需要小写：`boy.fbx`, 不是boy.FBX
 
+### 多动作
+#### 方案1：无需其它文件
+* 所有动作在同一个文件中：并且人物所有动作时长都小于10秒
+* [10*n, 10*n+1] 秒之间的动作代表id=n的动作。 注意动作结束的时间为10秒区间中的最后一个关键帧。
+
+####方案2：需要同名的XML文件
+* 所有动作在同一个文件中：对动作时长没有限制
+* 需要一个同名的XML文件。例如boy.fbx和boy.xml. 
+
+boy.xml文件格式如下
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<anims neck_yaw_axis="x" neck_pitch_axis="-z">
+  <anim name="standing" id="0" starttick="0" endtick="40"  looptype="0"/>
+  <anim name="walk" id="4" speed="3.1" starttick="50" endtick="74"  looptype="0"/>
+  <anim name="run" id="5" speed="5" starttick="80" endtick="100"  looptype="0"/>
+  <anim name="back" id="6" starttick="110" endtick="120"  looptype="0"/>
+</anims>
+```
+* anims@neck_yaw_axis: 默认的头部左右转动轴。如果没有此参数将禁止头部转动。 例如"x","y","z","-z"等。
+* anims@neck_pitch_axis: 默认的头部上下转动轴。如果没有此参数将禁止头部转动。 例如"x","y","z","-z"等。
+* anim@name: 表示动画名字，只是方便用户看到
+* anim@id: id 是内部动作ID， 请参考`内部动作ID列表`。0表示待机， 4是走， 5是跑
+* anim@starttick， endtick: 动作区间。单位是帧tick.
+* anim@speed: 人物行走速度。单位m/s. 默认速度一般是4m/s. 
+* anim@looptype: 循环类型. 0 循环， 1 不循环
+
 ### 骨骼
 为了让同一个项目产品中的的动画可以尽量通用，我们建议所有的人物初始绑定姿势(Initial Bone Pose)是一样的。 我们建议使用著名的Da Vinci 达芬奇姿势作为初始绑定姿势。
 
@@ -37,32 +65,6 @@ FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。
  * att_waist: 腰部
  * att_mount or att_shield: 默认坐骑点
  * att_mount[0-f]: att_mount0, att_mountf0, etc. 座位，车辆的化可以有最多256个座位。
-
-### 多动作
-#### 方案1：无需其它文件
-* 所有动作在同一个文件中：并且人物所有动作时长都小于10秒
-* [10*n, 10*n+1] 秒之间的动作代表id=n的动作。 注意动作结束的时间为10秒区间中的最后一个关键帧。
-
-####方案2：需要同名的XML文件
-* 所有动作在同一个文件中：对动作时长没有限制
-* 需要一个同名的XML文件。例如boy.fbx和boy.xml. 
-
-boy.xml文件格式如下
-
-```
-<?xml version="1.0" encoding="utf-8"?>
-<anims>
-  <anim name="standing" id="0" starttick="0" endtick="40"  looptype="0"/>
-  <anim name="walk" id="4" speed="3.1" starttick="50" endtick="74"  looptype="0"/>
-  <anim name="run" id="5" speed="5" starttick="80" endtick="100"  looptype="0"/>
-  <anim name="back" id="6" starttick="110" endtick="120"  looptype="0"/>
-</anims>
-```
-* name: 表示动画名字，只是方便用户看到
-* id: id 是内部动作ID， 请参考内部动作ID。0表示待机， 4是走， 5是跑
-* starttick， endtick: 动作区间。单位是帧tick.
-* speed: 人物行走速度。单位m/s. 默认速度一般是4m/s. 
-* looptype: 循环类型. 0 循环， 1 不循环
 
 ### 内部动作ID列表
 下面动作ID，引擎内部的自动机会自动切换。 ID<1000的动作为内部动作， 大与1000为外部动作。
