@@ -4,7 +4,6 @@
 - [[ParacraftPlugins]]
 - [[TutorialSimplePlugin]]
 - [[ParacraftFeatures]]
-- [ParacraftWiki](https://github.com/LiXizhi/ParaCraft/wiki)
 - [[InstallNPLRuntime]]
 - [[FBXModel]]
 - [[Credits]]
