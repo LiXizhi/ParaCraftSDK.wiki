@@ -1,1 +1,1 @@
-website: [paracraft](http://www.paracraft.cn) | [NPL project](www.nplproject.com) | copyright by [tatfook 2016](http://lixizhi.github.io/ParaCraft/tatfook/)
+website: [ParaCraft](https://github.com/LiXizhi/ParaCraft/wiki) | [NPL project](www.nplproject.com) | copyright by [tatfook 2016](http://lixizhi.github.io/ParaCraft/tatfook/)
