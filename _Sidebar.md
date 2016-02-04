@@ -5,5 +5,6 @@
 - [[TutorialSimplePlugin]]
 - [[ParacraftFeatures]]
 - [[InstallNPLRuntime]]
+- [NPLReference](http://www.paraengine.com/twiki/bin/view/Main/NplReference)
 - [[FBXModel]]
 - [[Credits]]
