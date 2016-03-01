@@ -5,7 +5,10 @@ NPL runtime allows you to run NPL/lua script from command line. such as:
 ```
 NPL runtime is useful for running short CI scripts or background service. 
 
-## Install Guide
+## Install on Linux
+* Download and compile from [NPLRuntime source code](https://github.com/LiXizhi/NPLRuntime)
+
+## Install on Windows
 The win32 executable of NPL runtime is currently released with the ParacraftSDK. Follow the steps:
 * Download and install [ParacraftSDK](https://github.com/LiXizhi/ParaCraftSDK/archive/master.zip)
 * Make sure you have updated to the latest version, by running `./redist/paracraft.exe` at least once
