@@ -1,10 +1,11 @@
 > [首页](https://github.com/LiXizhi/ParaCraft/wiki) | **[[SDK首页|home]]**
 
-- [Paracraft on youtube](https://www.youtube.com/user/ParaEngine/videos)
+- [NPL Guide](https://github.com/LiXizhi/NPLRuntime/wiki)
 - [[ParacraftPlugins]]
 - [[TutorialSimplePlugin]]
 - [[ParacraftFeatures]]
 - [[InstallNPLRuntime]]
-- [NPLReference](http://www.paraengine.com/twiki/bin/view/Main/NplReference)
+- [NPLReference](https://codedocs.xyz/LiXizhi/NPLRuntime/)
 - [[FBXModel]]
+- [Paracraft on youtube](https://www.youtube.com/user/ParaEngine/videos)
 - [[Credits]]
