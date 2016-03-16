@@ -6,6 +6,10 @@ ParacraftSDK is the software development environment for [Paracraft](http://www.
 #### Installation
    * run bin/start.bat
 
+#### Getting Started
+   * [NPL Guide](https://github.com/LiXizhi/NPLRuntime/wiki): Paracraft in written 100% in NPL.
+   * [[ParacraftSDK Overview|GettingStarted]]
+
 #### Tutorials
    * [simple plugin tutorial](TutorialSimplePlugin)
    * [simple app tutorial](TutorialSimpleApp)
