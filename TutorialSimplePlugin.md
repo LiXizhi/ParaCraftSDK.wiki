@@ -33,6 +33,23 @@ When programming with NPL, the code will reference other script or asset file by
 * if none of above places are found, we will report file not found. 
 Please also note, some API allows you to use specify search order, temporarily disable some places, or include certain directory like the current writable directory. Please refer to the usage of each API for details. 
 
+### Paracraft Packages
+When development complex plugins, one may need to read and modify the source code of Paracraft. This can be done by installing paracraft package. 
+
+In your mod's developmenet directory, one can install source code packages. Just create `./npl_packages` folder in your mod directory, and follow the [NPL package guide](https://github.com/LiXizhi/NPLRuntime/wiki/npl_packages).
+
+Two important packages for paracraft developement is at:
+- [main package](https://github.com/NPLPackages/main): NPL standard library source code
+- [paracraft package](https://github.com/NPLPackages/paracraft): paracraft source code
+
+```lua
+cd npl_packages
+git clone https://github.com/NPLPackages/main.git
+git clone https://github.com/NPLPackages/paracraft.git
+```
+
+> it is NOT advised to modify or add files in the `./npl_packages` folder, instead create a similar directory structure in your mod directory if you want to add or modify package source code. If you do want to contribute to our official packages, please fork them on github and send us pull requests. The author of paracraft may consider merging your code in the next public release. 
+
 ### Understanding Plugin Code
 When paracraft starts, it will load the file at `./Mod/_plugin_name_/main.lua` for each enabled plugin. It is the entry point of any plugin, everything else is up to the developer. 
 
@@ -89,9 +106,11 @@ The least recommended way to extend paracraft is to clone the source code files 
 The best documentation is the source code of paracraft which is in the `./src/script/apps/Aries/Creator/Game` folder and several plugin demos in the `./_mod` folder. Since code is fully documented, use search by text for all the files in `./src/script`, as if you are googling on the web.
 
 ### Debugging
+For detailed information, please see [NPL Debugging and Logs](https://github.com/LiXizhi/NPLRuntime/wiki/DebugAndLog)
+
+* Use `./redist/log.txt` to print and check log file.
 * press `F12` to bring up the buildin debugger.
 * use `Ctrl+F3` to use the MCML browser for building GUI pages.
-* use `./redist/log.txt` to print and check log file.
 * use GUI debuggers for NPL in visual studio. 
 
 ### Plugin Deployment
@@ -104,3 +123,4 @@ You can redistribute your plugins in any way you like. We highly recommend that 
 ### Further Readings
 * Check out all sample plugins in `./_mod` folder. 
 * Check out all the SDK video tutorials by the author of Paracraft on the website.
+* Read NPL Runtime's [official wiki](https://github.com/LiXizhi/NPLRuntime/wiki)
