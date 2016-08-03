@@ -42,7 +42,7 @@ Two important packages for paracraft developement is at:
 - [main package](https://github.com/NPLPackages/main): NPL standard library source code
 - [paracraft package](https://github.com/NPLPackages/paracraft): paracraft source code
 
-```lua
+```
 cd npl_packages
 git clone https://github.com/NPLPackages/main.git
 git clone https://github.com/NPLPackages/paracraft.git
