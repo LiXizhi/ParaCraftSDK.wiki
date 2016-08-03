@@ -42,6 +42,8 @@ Two important packages for paracraft developement is at:
 - [main package](https://github.com/NPLPackages/main): NPL standard library source code
 - [paracraft package](https://github.com/NPLPackages/paracraft): paracraft source code
 
+More information about [source code overview](https://github.com/LiXizhi/NPLRuntime/wiki/SourceCodeOverview).
+
 ```
 cd npl_packages
 git clone https://github.com/NPLPackages/main.git
