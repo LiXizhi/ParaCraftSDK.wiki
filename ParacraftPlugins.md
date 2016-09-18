@@ -5,6 +5,7 @@ For most script based plugins, just download the source code from its github sit
 
 ## Download Recommended plugins
 * [STL exporter](https://github.com/LiXizhi/STLExporter): save model to stl file and prepare for 3D printing
+* [NPL CAD](https://github.com/tatfook/NPLCAD): NPL scripting based Cad
 * [MC importer](https://github.com/LiXizhi/MCImporter): load minecraft world dynamically from its world directory
 * [MySql connector](https://github.com/LiXizhi/luasql): mysql database client
 
