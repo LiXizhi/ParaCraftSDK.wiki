@@ -34,7 +34,7 @@ When programming with NPL, the code will reference other script or asset file by
 Please also note, some API allows you to use specify search order, temporarily disable some places, or include certain directory like the current writable directory. Please refer to the usage of each API for details. 
 
 ### Paracraft Packages
-When development complex plugins, one may need to read and modify the source code of Paracraft. This can be done by installing paracraft package. 
+When develop complex plugins, one may need to read and modify the source code of Paracraft. This can be done by installing paracraft package. 
 
 In your mod's developmenet directory, one can install source code packages. Just create `./npl_packages` folder in your mod directory, and follow the [NPL package guide](https://github.com/LiXizhi/NPLRuntime/wiki/npl_packages).
 
