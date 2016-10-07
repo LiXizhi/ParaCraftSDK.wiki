@@ -1,4 +1,5 @@
 # Create Your First Paracraft Plugin
+Here is a video tutorial. [video](https://github.com/LiXizhi/NPLRuntime/wiki/TutorialParacraftMod)
 
 * Get or clone ParacraftSDK from git to your local disk. It is recommended that you fork the SDK project and stay in sync with us. 
 * Before you start, make sure you have run Paracraft.exe in `./redist` folder to obtain a copy of Paracraft. You can also copy any paracraft installation to the `./redist` folder manually.
@@ -105,7 +106,7 @@ There are three recommended ways to extend paracraft
 The least recommended way to extend paracraft is to clone the source code files of paracraft to development directory and modify them. Because plugin directory is searched before the main paracraft source code pkg file, it is possible to overwrite source code of paracraft in this way, but you are highly decouraged to do so. If you are requesting a feature that can not be added via the recommended ways, please inform the developers of paracraft to add a new filter for you, instead of modifying our source code directly in your plugin. 
 
 ### Documentation
-The best documentation is the source code of paracraft which is in the `./src/script/apps/Aries/Creator/Game` folder and several plugin demos in the `./_mod` folder. Since code is fully documented, use search by text for all the files in `./src/script`, as if you are googling on the web.
+The best documentation is the source code of paracraft which is in the [paracraft package](https://github.com/NPLPackages/paracraft) and several plugin demos in the `./_mod` folder. Since code is fully documented, use search by text in source code for documentations, as if you are googling on the web.
 
 ### Debugging
 For detailed information, please see [NPL Debugging and Logs](https://github.com/LiXizhi/NPLRuntime/wiki/DebugAndLog)
