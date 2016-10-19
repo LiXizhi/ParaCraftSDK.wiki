@@ -6,6 +6,7 @@
 - [[TutorialSimplePlugin]]
 - [[ParacraftFeatures]]
 - [[InstallNPLRuntime]]
+- [ParacraftFilters](https://github.com/NPLPackages/paracraft/blob/master/script/apps/Aries/Creator/Game/ParacraftFilters.md)
 - [NPLReference](https://codedocs.xyz/LiXizhi/NPLRuntime/)
 - [[FBXModel]]
 - [Paracraft on youtube](https://www.youtube.com/user/ParaEngine/videos)
