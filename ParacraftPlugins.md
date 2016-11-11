@@ -4,6 +4,7 @@
 
 > 如果你从wikicraft网页自动安装插件，请务必点击`安装新插件`并保持Paracraft在运行．　
 
+
 ## How to Install Plugins Manually
 For most script based plugins, just download the source code from its github site and put its zip file to ./Mod folder, and then enable the plugin in paracraft. 
 
