@@ -2,6 +2,12 @@
 - 请先下载并启动Paracraft, 点击`Mod加载`
 - 点击访问wikicraft的[Paracraft Mod页面](http://wikicraft.cn/wiki/mod/packages)下载或发布插件
 
+[启动Paracraft](http://www.paracraft.cn/) | [访问wikicraft](http://wikicraft.cn/wiki/mod/packages)
+------------- | -------------
+![image](https://cloud.githubusercontent.com/assets/94537/20213249/a1d1bd6a-a842-11e6-9d56-94bfc2d8f69d.png) | ![image](https://cloud.githubusercontent.com/assets/94537/20213238/8e8693e8-a842-11e6-94d3-5c19a6168c4a.png)
+
+
+
 ## How to Install Plugins Manually
 For most script based plugins, just download the source code from its github site and put its zip file to ./Mod folder, and then enable the plugin in paracraft. 
 
