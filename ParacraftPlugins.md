@@ -1,6 +1,6 @@
 # Paracraft插件下载
-- 请先下载并启动Paracraft, 点击`Mod加载`
-- 点击访问wikicraft的[Paracraft Mod页面](http://wikicraft.cn/wiki/mod/packages)下载或发布插件
+- 启动Paracraft, 并打开`Mod加载`界面
+- 访问wikicraft的[Paracraft Mod页面](http://wikicraft.cn/wiki/mod/packages)下载或发布插件
 
 [启动Paracraft](http://www.paracraft.cn/) | [访问wikicraft](http://wikicraft.cn/wiki/mod/packages)
 ------------- | -------------
