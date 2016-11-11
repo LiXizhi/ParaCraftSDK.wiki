@@ -1,4 +1,4 @@
-# Paracraft插件下载
+# Paracraft插件安装
 
 [第一步:启动Paracraft](http://www.paracraft.cn/) | [第二步:访问wikicraft](http://wikicraft.cn/wiki/mod/packages)
 ------------- | -------------
