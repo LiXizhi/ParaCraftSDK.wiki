@@ -9,5 +9,6 @@
 - [ParacraftFilters](https://github.com/NPLPackages/paracraft/blob/master/script/apps/Aries/Creator/Game/ParacraftFilters.md)
 - [NPLReference](https://codedocs.xyz/LiXizhi/NPLRuntime/)
 - [[FBXModel]]
+- [[Rebranding]]
 - [Paracraft on youtube](https://www.youtube.com/user/ParaEngine/videos)
 - [[Credits]]
