@@ -17,6 +17,9 @@ ParacraftSDK is the software development environment for [Paracraft](http://www.
 Here is a list of user created paracraft plugins. All of them are open source. They are a great way to learn ParacraftSDK.
    * [[ParacraftPlugins]]
 
+#### Deploy your software & Rebranding
+We suggest you upload your mod in [[ParacraftPlugins]], so that every paracraft users can see and install them directly from the software. However, if you want to redistribute paracraft as a branded and stand-alone software, please read our [Free License File](License) and see the [Rebranding Guide](Rebranding). Rebranding allows you to change paracraft's login or setup user interface when distributing your software.
+
 #### Directories In Installation Folder
    * ./samples: 		Samples/templates, there may be a separate start.bat under each folder
    * ./redist: 			redistributable runtime environment of Paracraft.
