@@ -8,7 +8,7 @@ FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。
 > * 请使用`FBX 2014/2015`的版本。一般需要3dsmax, maya 2015, 2016的版本
 > * 如果你希望FBX中内置贴图文件，请选择`Embed Media`. 否则贴图必须放在同目录下
 >   * 贴图必须为`png, dds, jpg`格式
-> * 文件扩展名需要小写：`boy.fbx`, 不是boy.FBX
+> * 文件扩展名建议小写：`boy.fbx`, 不是boy.FBX
 > * 每个顶点最多受到4个骨骼的影响， 超出4个权重较小的会被忽略
 > * 你可以`Export Selected`, 有权重的骨骼会自动导出，但是要记得选择那些没有权重的骨骼，例如`att_lefthand`
 > * 在引擎中显示的模型可能左右与Max,Maya中是反的. 
