@@ -1,4 +1,4 @@
-#Credits page for Paracraft
+# Credits page for Paracraft
 *Written by LiXizhi*
 
 [Paracraft](http://www.paracraft.cn) is a standalone 3d animation software for everyone. One can use blocks to create animated characters, movies, and interactive stories. Paracraft is free [see also: license file](https://raw.githubusercontent.com/LiXizhi/ParaCraftSDK/master/LICENSE), and mostly for educational use [see also: NPL project](http://www.nplproject.com). 
