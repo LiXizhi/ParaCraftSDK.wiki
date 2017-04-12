@@ -1,10 +1,9 @@
 # Credits page for Paracraft
-*Written by LiXizhi*
 
 [Paracraft](http://www.paracraft.cn) is a standalone 3d animation software for everyone. One can use blocks to create animated characters, movies, and interactive stories. Paracraft is free [see also: license file](https://raw.githubusercontent.com/LiXizhi/ParaCraftSDK/master/LICENSE), and mostly for educational use [see also: NPL project](http://www.nplproject.com). 
 
 ## Main Developer:
-  LiXizhi (mailto:lixizhi@yeah.net). Paracraft is written in NPL/Lua (over a million lines) and ParaEngine (a cross platform C++ game engine).  NPL/ParaEngine were also written by LiXizhi, since 2004. 
+  LiXizhi (mailto:lixizhi@yeah.net). Paracraft is written in NPL (over a million lines) and ParaEngine (a cross platform C++ game engine).  NPL/ParaEngine were also written by LiXizhi, since 2004. 
 
 ## Common Misconceptions:
 [Minecraft](http://www.minecraft.net) is a trademark of MOJANG, and we have *nothing* to do with it. But we are very much inspired by it and hope one day we can reach those great guys and share ideas.
