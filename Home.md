@@ -1,4 +1,4 @@
-##Welcome to the ParaCraftSDK wiki
+## Welcome to the ParaCraftSDK wiki
 
 #### ParaCraftSDK Introduction
 ParacraftSDK is the software development environment for [Paracraft](http://www.paracraft.cn). Although Paracraft is mainly for education, NPL/ParacraftSDK allows for serious software development (see also [feature list](ParacraftFeatures)). With ParacraftSDK, one can create plugins(mod) for paracraft, or standalone applications that can be published to PC/Web/Android/iOS for free. 
