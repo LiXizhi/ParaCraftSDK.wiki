@@ -168,4 +168,132 @@ uv动画是指通过在程序运行时动态改变纹理坐标，实现动态效
 
 * 播放UV动画时需要关闭Z-write， 命名时参考材质名称规范
 
+### 粒子系统
+跟uv 动画一样， FBX也不支持保存粒子系统信息。 所以引擎也是通过读取附加属性的方式来设置粒子系统信息。
+
+* 粒子系统必须绑定在一个骨骼节点上。 绑定时只需在面片上面添加一个字符串类型的附加属性ps_material, 其值为材质名
+* 由于粒子系统的参数非常多， 所以我们使用一段lua脚本来保存参数。 在需要生成粒子系统的材质上添加一个字符串类型的附加属性ps_param。 然后填入脚本
+> *-- 粒子的颜色， 我们的粒子系统只支持3个采样， 即开始 中间 结束
+> *-- 颜色取值范围为0-1, 分别代表r g b
+> *color =
+> *{
+> *	{1, 1, 1}; -- 开始颜色
+> *	{1, 0, 0}; -- 中间颜色
+> *	{1, 1, 0}; -- 结束颜色
+> *};
+> *
+> *-- 粒子的透明度， 同颜色一样 只支持3个采样
+> *-- 取值范围0-1
+> *alpha =
+> *{
+> *	1,		-- 开始不透明
+> *	0.5, 	-- 过度到半透明
+> *	0,		-- 淡出中消失
+> *};
+> *
+> *-- 粒子大小的变化， 同上， 只支持3个采样
+> *size =
+> *{
+> *	0.1,	-- 一开始很小
+> *	1,		-- 过度到正常大小
+> *	0.1,	-- 消失不见	
+> *};
+> *
+> *-- 粒子发射器的速率
+> *rate =
+> *{
+> *	[0] = 1;		-- 第0帧时， 发射器一秒发射1个粒子
+> *	[50] = 100;		-- 第50帧时， 发射器过度到一秒发射100个粒子
+> *	[100] = 50;		-- 第100帧时， 发射器过度到一秒发射50个粒子， 然后循环到第0帧
+> *};
+> *
+> *-- 粒子速度
+> *speed = 
+> *{
+> *	[0] = 1;		-- 第0帧时， 发射器发射出来的粒子速度为1
+> *	[100] = 10;		-- 第100帧时， 发射器发射出来的粒子速度为100， 然后循环到第0帧
+> *};
+> *
+> *-- 速度的变化量， 粒子的速度为V(0) = speed + variation * rand(-1,1).
+> *variation = 
+> *{
+> *	[0] = 1;
+> *	[100] = 10;
+> *};
+> *
+> *-- 粒子的生命
+> *lifeTime = 
+> *{
+> *	[0] = 1;
+> *	[100] = 10;
+> *};
+> *
+> *-- the half length of the emitter plane
+> *emitterWidth= 
+> *{
+> *	[0] = 1;
+> *	[100] = 10;
+> *};
+> *
+> *-- the half width of the emitter plane
+> *emitterHeight =
+> *{
+> *	[0] = 1;
+> *	[100] = 10;
+> *};
+> *
+> *-- 粒子发射器的原点坐标（相对于面片的偏移量）。 
+> *pos =
+> *{
+> *	x = 0;
+> *	y = 0;
+> *	z = 0;
+> *};
+> *
+> *-- how the texture blending is applied to each particle. In most cases, it is 2 ALPHA_BLEND or 4 ADDITIVE ALPHA.
+> *-- 0 for OPAQUE; 1 ADDITIVE BLEND; 2 ALPHA_BLEND(using alpha); 3 TRANSPARENT(using alpha testing); 4 ADDITIVE ALPHA;
+> *blend = 2;
+> *
+> *-- this parameter is only used for sphere emitter type It is the angle between the emitting direction and downward > *direction in range [-Pi/2, Pi/2]. Default value is 0, which is the downward direction like the plane emitter.
+> *rotation = 0;
+> *
+> *-- 取值0-1 用来表示color， alpha， size的中间值， 0.5表示生命周期的一半为中间值
+> *mid = 0.5;
+> *
+> *-- 重力
+> *gravity = 9.8;
+> *
+> *-- this is 0,1,2. usually means how the particles are rendered.
+> *-- 0 or 2 means normal particle which is centered on the particle origin with a given size.
+> *-- 1 means that particle is rendered with origin at the particle system center and extends to the particle origin.
+> *displayType = 0;
+> *
+> *-- 发射器类型
+> *-- 不设置则为plane
+> *emitterType = "sphere";
+> *
+> *-- it is a randome force that is applied to a particle at each frame. By default it is 0. Applying a random force will create a random path for each spawned particle.
+> *forceRandom = 1;
+> *
+> *-- it is a trail length of the particle, the facing of the trail is the current speed vector. 
+> *latitude = 0;
+> *
+> *-- it controls how fast the speed magnitude of a particle dwindles as its life is approaching the end.
+> *-- in formula, it is V*expf(-1.0f * slowdown * p.life), where p.life is the current life of a particle in seconds.
+> *-- if slowdown is infinitely small, there will be no slowed down; if it is big(such as 1), the particle will has no speed after just a few seconds from birth. 
+> *slowdown = 0.01;
+> *
+> *-- UV rotation value
+> *texRotateSpeed = 0;
+> *
+> *--  whether using billboard when during the particles. In most cases, this is true, because particles are usually drawn with triangle quads facing the camera.
+> *billboard = true;
+> *
+> *-- the texture will be evenly divided in to row * col tiles, and that ParaEngine's particle system will randomly pick one to use for each newly born particle.
+> *row = 1;
+> *col = 1;
+> *
+> *-- att for rotate partice
+> *rotate2SpeedDirection = true;
+
 
