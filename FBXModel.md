@@ -297,3 +297,5 @@ col = 1;
 -- att for rotate partice
 rotate2SpeedDirection = true;
 ```
+
+* 材质没有被使用是不会被导出到fbx， 为了保证材质能被导出， 可以创建一个使用这个材质的面片， 同时把他的可见性设置为不可见。 引擎遇到不可见的node， 会忽略他的所有mesh
