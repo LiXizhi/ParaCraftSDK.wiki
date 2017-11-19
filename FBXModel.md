@@ -1,5 +1,5 @@
 ## 导入FBX模型
-FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。
+FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。NPLRuntime支持FBX格式的读写，但是由于FBX存在各种SDK版本的差异，我们在产品发布时，建议使用NPLRuntime内置的X文件，保证文件可以被未来版本的NPLRuntime读取。
 
 ### 导出选项
 在Maya或3dsmax中选择导出..., 请注意如下导出选项：
