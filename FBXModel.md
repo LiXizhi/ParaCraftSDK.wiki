@@ -146,15 +146,17 @@ boy.xml文件格式如下
 * 贴图文件名： 如果文件名以`_32bits`结束，则为32位高清图片，例如`tex_32bits.png`,否则为压缩格式，会有色彩失真或模糊。
 
 #### 贴图文件路径
-对于非嵌入式贴图。如果贴图名字为: "C:\MyApp\Texture\AAA\BBB.png", FBX模型在"Model\BBB.fbx"
+对于非嵌入式贴图。如果贴图名字为: "C:\XXX\MyApp\Texture\AAA\BBB.png", FBX模型在"Model\BBB.fbx"
 我们会按照下面的次序寻找贴图，直到找到贴图。 
 - `Model/BBB.png` 先尝试模型所在目录
-- 按照父路径依次寻找
-  - `MyApp/Texture/AAA/BBB.png`
+- 按照父路径(掉过根目录)依次寻找
+  - `MyApp/Texture/AAA/BBB.png` 
   - `Texture/AAA/BBB.png` 
   - `AAA/BBB.png` 
   - `BBB.png`
 - 如果没有找到，则用默认贴图，并输出warning
+
+> 所以建议美术制作时，如果是这种全局路径最好直接放在"C:\MyApp\Texture\AAA\BBB.png"，用一个尽量浅的目录，这样第一次就能找到`Texture/AAA/BBB.png`
 
 **材质名称规范**
 
