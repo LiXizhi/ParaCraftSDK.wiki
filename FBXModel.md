@@ -149,12 +149,20 @@ boy.xml文件格式如下
 对于非嵌入式贴图。如果贴图名字为: "C:\XXX\MyApp\Texture\AAA\BBB.png", FBX模型在"Model\BBB.fbx"
 我们会按照下面的次序寻找贴图，直到找到贴图。 
 - `Model/BBB.png` 先尝试模型所在目录
-- 按照父路径(掉过根目录)依次寻找
+- 按照父路径(跳过最上级目录)依次寻找
   - `MyApp/Texture/AAA/BBB.png` 
   - `Texture/AAA/BBB.png` 
   - `AAA/BBB.png` 
   - `BBB.png`
 - 如果没有找到，则用默认贴图，并输出warning
+
+如果FBX导出是，使用了相对路径`..\`， 此时如果贴图名字为: ..\Texture\BBB.png", FBX模型在"Model\XXX\BBB.fbx"
+我们会按照下面的次序寻找贴图，直到找到贴图。 
+- `Model/XXX/BBB.png` 先尝试模型所在目录
+- 用相对FBX的路径尝试一次: `Model/Texture/BBB.png`
+- 按照父路径(跳过最上级目录)依次寻找
+  - `Texture/BBB.png` 
+  - `BBB.png`
 
 > 所以建议美术制作时，如果是这种全局路径最好直接放在"C:\MyApp\Texture\AAA\BBB.png"，用一个尽量浅的目录，这样第一次就能找到`Texture/AAA/BBB.png`
 
