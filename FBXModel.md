@@ -6,7 +6,7 @@ FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。NPL
 > * 建模时注意：单位为`米`，面向`X轴`正方向.1米对应一个方格大小。 太大会导致模型不显示。
 > * 导出时请选择`Up-axis`为Y轴（Y轴朝上）
 > * 建模时，模型以+x轴为正前方朝向
-> * 请使用`FBX 2014/2015`的版本。一般需要3dsmax, maya 2015, 2016的版本
+> * 请使用`FBX 2014/2015`的版本。一般需要3dsmax/maya 2015, 2016, 2017以上的版本
 > * 如果你希望FBX中内置贴图文件，请选择`Embed Media`. 否则贴图必须放在FBX的同目录下或者APP的某个子目录中
 >   * 贴图必须为`png, dds, jpg`格式
 > * 文件扩展名建议小写：`boy.fbx`, 不是boy.FBX
@@ -20,7 +20,9 @@ FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。NPL
 - 注意导出的范围：网格，相机，灯光，动画设备等
 - 应用程序通常可让您导出选定的对象或整个场景
 - 确保只导出所选场景或从场景中删除不需要的数据
-- 网格 - 删除施工历史(construction history)，Nurbs，Nurms，细分曲面必须转换为多边形 - 例如三角形
+- 网格 
+   - 删除施工历史(construction history)，Nurbs，Nurms，细分曲面必须转换为多边形 - 例如三角形
+   - 注意：导出前尽量合并网格Mesh，一些大的场景Maya导出可能要10分钟，耐心等待
 - 动画 - 选择正确的帧率，动画长度等
 - 混合形状/变形 - 确保您的Blendshapes（Maya）或Morph目标（Max）分配/设置了导出网格
 - 纹理 - 确保您的纹理已经存成dds或png,jpg格式。可以选择内置纹理(embedded texture)
