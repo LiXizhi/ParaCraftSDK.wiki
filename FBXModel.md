@@ -22,7 +22,8 @@ FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。NPL
 - 确保只导出所选场景或从场景中删除不需要的数据
 - 网格 
    - 删除施工历史(construction history)，Nurbs，Nurms，细分曲面必须转换为多边形 - 例如三角形
-   - 注意：导出前尽量合并网格Mesh，一些大的场景Maya导出可能要10分钟，耐心等待
+   - 注意：导出前尽量合并网格`Mesh->Combine`，一些大的场景Maya导出可能要10分钟，耐心等待
+   - 注意：导出前尽量`Modify->Reset transform`
 - 动画 - 选择正确的帧率，动画长度等
 - 混合形状/变形 - 确保您的Blendshapes（Maya）或Morph目标（Max）分配/设置了导出网格
 - 纹理 - 确保您的纹理已经存成dds或png,jpg格式。可以选择内置纹理(embedded texture)
@@ -368,7 +369,7 @@ rotate2SpeedDirection = true;
 * 材质没有被使用是不会被导出到fbx， 为了保证材质能被导出， 可以创建一个使用这个材质的面片， 同时把他的可见性设置为不可见。 引擎遇到不可见的node， 会忽略他的所有mesh
 
 ### 常见问题
-- 模型缺失或错位： 导出前请先将所有模型合并为一个mesh网格，triangulate后再导出，注意有些大的模型可能需要5-10分钟
+- 模型缺失或错位： 导出前请先将所有模型合并为一个mesh网格，triangulate后再导出，注意有些大的模型可能需要5-10分钟. 另外导出前最好reset transform.
 - 看不见模型：注意导出的单位为米。可能是模型太大或太小
 - Y方向不对：FBX导出时可选择方向
 - 没有材质：FBX导出时请选择Embed Texture（只支持dds,jpg,png），或者将材质放在FBX同目录下。
