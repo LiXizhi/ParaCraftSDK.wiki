@@ -1,7 +1,7 @@
 # LICENSE for NPL/ParaEngine/Paracraft
 * Author: LiXizhi
 * Contact: lixizhi@yeah.net
-* Version 1.0 
+* Version 1.1 
 * Date: 2015.3.19
 
 Below are three license files for NPL, ParaEngine, and Paracraft(SDK).
