@@ -87,7 +87,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ### LICENSE for ParaCraft and ParaCraftSDK (中文摘要)
 详见英文。 要点翻译：
-软件需遵守GPL协议， 否则需要满足下面条件：
+软件需遵守GPL协议并且不能用于商业化， 否则需要满足下面条件：
 
 1. 在最终发布的产品中保留用户可查看到的License内容.
 1. 如果发布的软件含用户界面， 需要在软件启动过程中展示Made with Paracraft的文字或图形。上述展示只有在原作者书面同意的前期下才能移除。
