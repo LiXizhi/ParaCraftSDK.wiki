@@ -69,25 +69,32 @@ GPL全称是The GNU General Public License，是目前大多数的GNU程序和�
 Copyright (c) 2004-2015 LiXizhi
 Copyright (c) 2007-2014 ParaEngine Co.
 Copyright (c) 2014-2015 Tatfook Co.
-ParaEngine is copyrighted by the bove parties. 
+ParaEngine is copyrighted by the above parties. 
 Contact: lixizhi@yeah.net
 
 For non-commercial use, you may use, distribute and copy the Paracraft(SDK) and source code under the terms of GNU General Public License, which is shown here:
 http://www.gnu.org/copyleft/gpl.html
 
-For commercial use or you do not want to disclose your source code as dictated in above GPL license, the following terms must be met:
+For commercial use of Paracraft or you do not want to disclose your source code as dictated in above GPL license, the following terms must be met:
 
 1. The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. 
 1. If the released software contains a graphical user interface, a text or image logo of (Powered by ParaEngine) is required to show in a user-visible place during software startup. The notice can only be removed if any of the above copyrighted parties agree via contract. 
 2. If any logo appears in user-generated works(worlds or video streams) made with a modified version of Paracraft, the Paracraft Logo should be shown as 4. well.
 3. Commercial use of paracraft or its modified versions should pay 5% of total revenue only if its revenue exceed 10000 USD or equivalent amount in other currency. Contact the author for additional permission to remove 5% of the total revenue requirement.
 
+Please note that the following situations are considered to be commercial use of paracraft:
+1 selling user works created by paracraft, including videos, lessons, etc.
+2 selling paracraft plugins.
+3 publishing modified or rebranded version of paracraft.
+
+However, in most cases, we will not charge you a fee for the first two situations. 
+
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
 ### LICENSE for ParaCraft and ParaCraftSDK (中文摘要)
 详见英文。 要点翻译：
-软件需遵守GPL协议并且不能用于商业化， 否则需要满足下面条件：
+软件需遵守GPL协议并且不能用于商业化(包括使用Paracraft制作的作品和课程)， 否则需要满足下面条件：
 
 1. 在最终发布的产品中保留用户可查看到的License内容.
 1. 如果发布的软件含用户界面， 需要在软件启动过程中展示Made with Paracraft的文字或图形。上述展示只有在原作者书面同意的前期下才能移除。
