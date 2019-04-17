@@ -87,16 +87,23 @@ Please note that the following situations are considered to be commercial use of
 2 selling paracraft plugins.
 3 publishing modified or rebranded version of paracraft.
 
-However, in most cases, we will not charge you a fee for the first two situations. 
+However, in most cases, we will not charge you a fee for the first two situations, especially for personal behaviors. 
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
 ### LICENSE for ParaCraft and ParaCraftSDK (中文摘要)
 详见英文。 要点翻译：
-软件需遵守GPL协议并且不能用于商业化(包括使用Paracraft制作的作品和课程)， 否则需要满足下面条件：
+软件需遵守GPL协议并且不能用于商业化， 否则需要满足下面条件：
 
 1. 在最终发布的产品中保留用户可查看到的License内容.
 1. 如果发布的软件含用户界面， 需要在软件启动过程中展示Made with Paracraft的文字或图形。上述展示只有在原作者书面同意的前期下才能移除。
 1. 如果使用Paracraft或Paracraft的修改版创作出的用户作品（包括视频和世界文件）含有任何品牌Logo, 则Paracraft的logo也必须展示。
 1. 如果将Paracraft或Paracraft的修改版进行商业化，收入超过1万美金或等值货币价值的收入，需支付5%的总收入给原作者。可联系作者获得移除本条款的权限和方法。 
+
+下列行为属于商业化使用Paracraft的行为:
+1. 销售使用Paracraft制作的用户作品，视频或课程。
+1. 销售Paracraft插件。
+1. 发布修改或贴牌的Paracraft版本。
+
+但是一般来讲对于前2种商业行为，我们不会向您收取费用, 尤其是个人行为。
