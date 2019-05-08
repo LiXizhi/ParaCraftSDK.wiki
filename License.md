@@ -11,6 +11,7 @@ In general, GPL is the base license for all ParaEngine related software. NPL has
 ```
 Copyright (c) 2004-2015 LiXizhi
 Copyright (c) 2007-2014 ParaEngine Co.
+Copyright (c) 2014-2015 Tatfook Co.
 
 This software is provided 'as-is', without any express or implied
 warranty.  In no event will the authors be held liable for any damages
@@ -90,39 +91,39 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 大致上，ParaEngine相关软件的软件使用许可都是基于GPL协议。NPL使用的是对商业用途更友好的LGPL协议。
 
 ## NPL软件使用许可证
-
+```
 Copyright (c) 2004-2015 LiXizhi
 Copyright (c) 2007-2014 ParaEngine Co.
-
-
+Copyright (c) 2014-2015 Tatfook Co.
+```
 
 本软件“按原样”提供，没有任何明示或暗示的保证。在任何情况下，作者均不对因使用本软件而引起的任何损害承担责任。
 
 允许任何人将此软件用于任何目的，包括商业应用程序，改变它并重新自由地发布，只要满足如下的限制：
 
-１．不得歪曲本软件的来源;你不能   声称你写了原软件。如果您在产品中使用此软件，我们希望您在产品文档中的可以注明来源，但这不是必需的。
-２．已更改的源版本必须明确标记，不得误传为原始软件。
-３．不得从任何源代码分发中删除或更改此通知。
+1. 不得歪曲本软件的来源;你不能声称你写了原软件。如果您在产品中使用此软件，我们希望您在产品文档中的可以注明来源，但这不是必需的。
+1. 已更改的源版本必须明确标记，不得误传为原始软件。
+1. 不得从任何源代码分发中删除或更改此通知。
 
 NPL采用和LGPL兼容的协议：
-	LGPL的全称是 GNU Lesser General Public License，GNU 较宽松公共许可证，也是由协议是由自由软体基金会发布的许可证，是一个主要为类库使用设计的开源协议，和GPL要求任何使用/修改/衍生之GPL类库的的软件必须采用GPL协议不同。LGPL允许商业软件通过类库引用(link)方式使用LGPL类库而不需要开源商业软件的代码。这使得采用LGPL协议的开源代码可以被商业软件作为类库引用并发布和销售。
+   LGPL的全称是 GNU Lesser General Public License，GNU 较宽松公共许可证，也是由协议是由自由软体基金会发布的许可证，是一个主要为类库使用设计的开源协议，和GPL要求任何使用/修改/衍生之GPL类库的的软件必须采用GPL协议不同。LGPL允许商业软件通过类库引用(link)方式使用LGPL类库而不需要开源商业软件的代码。这使得采用LGPL协议的开源代码可以被商业软件作为类库引用并发布和销售。
 
 
 ## ParaEngine软件使用许可证  
-
+```
 Copyright (c) 2004-2015 LiXizhi
 Copyright (c) 2007-2014 ParaEngine Co.
 Copyright (c) 2014-2015 Tatfook Co.
 ParaEngine is copyrighted by the above parties. 
 Contact: lixizhi@yeah.net
-
+```
 你可以在GPL协议下使用，发布，和复制ParaEngine工具和源代码。GPL协议可以在如下网址查阅：
 http://www.gnu.org/copyleft/gpl.html
 
 如果你不想按照GPL协议的规定公布你的源代码，以下条款必须满足：
 
-1.上述版权声明和本许可声明应包含在本软件的所有副本或实质部分中。
-2.如果发布的软件包含图形用户界面，则需要在软件启动期间在用户可见的位置显示（Powered by ParaEngine）的文本或图像徽标。上述展示只有在原作者书面同意的前题下才能移除。
+1. 上述版权声明和本许可声明应包含在本软件的所有副本或实质部分中。
+1. 如果发布的软件包含图形用户界面，则需要在软件启动期间在用户可见的位置显示（Powered by ParaEngine）的文本或图像徽标。上述展示只有在原作者书面同意的前题下才能移除。
 
 
 ParaEngine采用GPL协议，但在满足特殊条件下，也允许使用者不开源：
@@ -131,13 +132,13 @@ GPL全称是The GNU General Public License，是目前大多数的GNU程序和�
 
 
 ## ParaCraft and ParaCraftSDK软件使用许可证  
-
+```
 Copyright (c) 2004-2015 LiXizhi
 Copyright (c) 2007-2014 ParaEngine Co.
 Copyright (c) 2014-2015 Tatfook Co.
 ParaEngine is copyrighted by the above parties. 
 Contact: lixizhi@yeah.net
-
+```
 对于非商业应用，你可以在GNU GPL协议下使用，发布，和复制Paracraft(SDK)及其源代码。GNU GPL协议可以在如下网址查阅：
 http://www.gnu.org/copyleft/gpl.html
 
