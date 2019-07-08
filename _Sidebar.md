@@ -11,5 +11,6 @@
 - [[FBXModel]]
 - [[Rebranding]]
 - [Paracraft on youtube](https://www.youtube.com/user/ParaEngine/videos)
+- [Letter To Developers](https://github.com/LiXizhi/ParaCraftSDK/wiki/LetterToDevelopers)
 - [[License]]
 - [[Credits]]
