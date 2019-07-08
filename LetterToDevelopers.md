@@ -6,9 +6,18 @@ NPL or Neural Parallel Language is an open source, fast, general-purpose scripti
 
 Unlike other programming languages, NPL Runtime is born with a built-in 3D computer game engine. Paracraft can be regarded as a visual IDE for the game engine or NPL. 
 
+The following resources may guide you to the world of NPL
+- [Official NPL wiki](https://github.com/LiXizhi/NPLRuntime/wiki)
+- [Source code of Paracraft](https://github.com/LiXizhi/paracraft)
+- [Official NPL packages](https://github.com/nplpackages/)
+- [Applications of NPL](https://github.com/tatfook/)
+- [Paracraft SDK](https://github.com/LiXizhi/paracraftSDK)
 
 
 
+
+```
 best
-Xizhi, 
+Xizhi, Li
 Developer of Paracraft and NPL
+```
