@@ -19,5 +19,5 @@ The following resources may guide you to the world of NPL
 ```
 best
 Xizhi, Li
-Developer of Paracraft and NPL
+Author of Paracraft and NPL
 ```
