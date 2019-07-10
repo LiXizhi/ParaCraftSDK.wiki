@@ -18,6 +18,6 @@ The following resources may guide you to the world of NPL
 
 ```
 best
-Xizhi, Li
+Li, Xizhi
 Author of Paracraft and NPL
 ```
