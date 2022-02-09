@@ -1,6 +1,8 @@
 ## 导入FBX模型
 FBX是autodesk公司的通用模型文件，FBX可以直接导入Paracraft。NPLRuntime支持FBX格式的读写，但是由于FBX存在各种SDK版本的差异，我们在产品发布时，建议使用NPLRuntime内置的X文件，保证文件可以被未来版本的NPLRuntime读取。
 
+> [Legacy plugin: ParaEngine X-file Exporter for 3dsmax 9.0](https://github.com/LiXizhi/ParaCraftSDK/tree/master/tools/ParaEngine3dsmaxPlugin/3dsmax_9_exporter_32bits_dll)
+
 ### 导出选项
 在Maya或3dsmax中选择导出..., 请注意如下导出选项：
 > * 建模时注意：单位为`米`，面向`X轴`正方向.1米对应一个方格大小。 太大会导致模型不显示。
