@@ -21,7 +21,8 @@ All modifications to the world is done via `command` or `task`
 All user interface is made by `mcml` page. 
  - `mcml`: mcml is a HTML/Javascript like markup language for building graphical and interactive windows. Except that it uses NPL as its scripting language. 
 
-
+## For programmers, best way to learn is to read code
+[[Source-Code-Overview]]
 
 
 
