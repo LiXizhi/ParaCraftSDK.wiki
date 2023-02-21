@@ -1,6 +1,7 @@
 > [首页](https://github.com/LiXizhi/ParaCraft/wiki) | **[[SDK首页|home]]**
 
 - [[Getting Started|GettingStarted]]
+- [[Source-Code-Overview]]
 - [NPL Guide](https://github.com/LiXizhi/NPLRuntime/wiki)
 - [[ParacraftPlugins]]
 - [[TutorialSimplePlugin]]
